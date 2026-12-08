@@ -107,19 +107,7 @@ li .link-btn {
 }
 /* the hero section */
 /*  this part ensures the hero section has a background image */
-.hero::before {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 65%;
-    top: 0;
-    left: 0;
-    background: url(./image/stripe-project/hero.svg);
-    background-size: cover;
-    background-repeat: no-repeat;
-    z-index: -1;
-    
-}
+ 
 .hero {
     position: relative;
     min-height: 100vh;
@@ -420,20 +408,20 @@ li .link-btn {
         display: none;
     }
     .sidebar-wrapper {
-        visibility: visible;
+        /* visibility: visible;
         transform: scale(1);
         opacity: 1;
         
-        display:none;
+        display:none; */
     } 
     .sidebar-wrapper.show {
-        visibility: visible;
+        /* visibility: visible;
         opacity: 1;
         transform: scale(1);
 
         pointer-events: auto;
 
-        display: block;
+        display: block; */
     }
     
 

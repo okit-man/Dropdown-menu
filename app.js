@@ -29,7 +29,7 @@ sidebarLinks.innerHTML = subLinks
     const { links, page } = items;
     return ` <article>
         <h4>${page}</h4>
-
+   
         <div class="sidebar-subLinks">
         ${links.map((links) => {
             // console.log(links)
@@ -46,7 +46,7 @@ sidebarLinks.innerHTML = subLinks
   .join("");
 
   linkBtn.forEach((btn) => { 
-    btn.addEventListener("mouseover", function(e) { 
+    btn.addEventListener("mouseover", function(e)  { 
         // console.log(e.currentTarget)
         const text = e.currentTarget.textContent;
         const temBtn = e.currentTarget.getBoundingClientRect();
@@ -59,7 +59,7 @@ sidebarLinks.innerHTML = subLinks
         if (tempPage) {
             const {page, links} = tempPage;
             submenu.classList.add("show");
-            submenu.style.left = `${center}px`;
+            submenu.style.left = `${center}px`; 
             submenu.style.top = `${bottom}px`;
             
             // OPTIONAL
